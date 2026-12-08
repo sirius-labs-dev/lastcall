@@ -4,7 +4,7 @@ Positions sit in a B+ tree sorted by liquidation price, so when the price moves,
 
 Built this week for the Solana "Perps and Prediction Markets" hackathon. It uses the open-source Torna B+ tree engine, which existed before, as a dependency. Devnet demo with a controlled price account; it is a liquidation engine for exchanges, not an exchange.
 
-Live demo: https://lastcall-three.vercel.app
+Live demo: https://lastcall-perps.vercel.app
 Program (devnet): https://explorer.solana.com/address/4UVaDBJ6JdcTmCA1dfYeCSu6JU4ymxaCZLqrhF6c2Btu?cluster=devnet
 Code: https://github.com/sirius-labs-dev/lastcall
 Torna: https://github.com/nzengi/torna

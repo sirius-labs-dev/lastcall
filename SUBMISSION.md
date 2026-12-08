@@ -91,13 +91,13 @@ and the tree bring-up sequence were adapted from Torna's open-source demo.
 
 ## How to try it (3 steps)
 
-1. Open https://lastcall-three.vercel.app. No wallet is needed: the site's server signs with throwaway devnet
+1. Open https://lastcall-perps.vercel.app. No wallet is needed: the site's server signs with throwaway devnet
    demo keys, and the browser only reads.
-2. Press one of the price buttons, for example −5%. The mark line moves into the long
+2. Press "Crash SOL −5%" (or one of the smaller price buttons). The mark line moves into the long
    positions, and the demo keeper liquidates the ones it crossed. Each event in the feed links
    to the transaction on Solana Explorer.
-3. Press "Open 6 positions at once" to refill the book with six traders sending at the same moment, and
-   "Reset to $60.49" to bring the price back.
+3. Press "Open 6 positions at once" to see six traders write at the same moment, and
+   "Reset to $60.49 and refill" to bring the price back and reopen the replayed positions a crash took (at most once a minute).
 
 ## How a perps exchange integrates Lastcall
 
@@ -133,7 +133,7 @@ has integrated it yet.
 
 ## Links
 
-- Live demo: https://lastcall-three.vercel.app
+- Live demo: https://lastcall-perps.vercel.app
 - Repository: https://github.com/sirius-labs-dev/lastcall (currently private)
 - Program on Solana Explorer: https://explorer.solana.com/address/4UVaDBJ6JdcTmCA1dfYeCSu6JU4ymxaCZLqrhF6c2Btu?cluster=devnet
 - Demo keeper (every liquidation transaction): https://explorer.solana.com/address/EELWac94mxx5ksknp9QdD2XeuoUr7b6z8JDPFTmbzrkk?cluster=devnet

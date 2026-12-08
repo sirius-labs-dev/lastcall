@@ -4,7 +4,7 @@ Sahne yönergeleri Türkçe, seslendirme / altyazı satırları İngilizce. Sesl
 İngilizce satırlar altyazı olarak eklenir. Düğme ve bölüm adları kayıt anında ekranda görünenle
 aynı olmalı; arayüzde bir etiket farklıysa ekrandakini esas al.
 
-Canlı demo: https://lastcall-three.vercel.app
+Canlı demo: https://lastcall-perps.vercel.app
 
 ---
 
@@ -45,7 +45,7 @@ sekmesine geri dön.
 ## Sahne 3 — Fiyatı düşür, tasfiye (0:30–0:55)
 
 **Ekran:** Keeper'ın açık olduğunu göster (arayüzde anahtar varsa "On"; imleçle işaret et).
-Sonra "−5%" düğmesine bas. Mark çizgisi sola süzülsün, geçtiği çubuklar amber olsun; keeper işlemi onaylanınca
+Sonra "Crash SOL −5%" düğmesine bas. Mark çizgisi sola süzülsün, geçtiği çubuklar amber olsun; keeper işlemi onaylanınca
 çubuklar patlasın ve "+ödül SOL" yazısı uçsun. Akışa düşen yeni satırları ve zincirdeki
 sayaçların (liquidated / keeper earned / insurance) arttığını göster. Gerekirse "−3%" ile bir kez daha bas.
 
@@ -88,7 +88,7 @@ imleçle göster.
 ## Sahne 6 — Dürüst sınırlar ve bu hafta yapılan (1:30–1:45)
 
 **Ekran:** Sayfanın en altına kaydır, dürüst sınırlar paragrafını göster. Sonra en üste dön,
-"Reset to $60.49" düğmesine bas ve hero başlığıyla bitir.
+"Reset to $60.49 and refill" düğmesine bas ve hero başlığıyla bitir.
 
 **EN:**
 > What this is, plainly: a liquidation engine an exchange can plug in, not an exchange.
@@ -101,7 +101,7 @@ imleçle göster.
 ## Kayıt öncesi kontrol listesi
 
 1. Sayfayı aç, haritanın yüklendiğini ve "live on devnet" göstergesini doğrula.
-2. "Reset to $60.49" düğmesine bas; mark fiyatı $60.49 olsun.
+2. "Reset to $60.49 and refill" düğmesine bas; mark fiyatı $60.49 olsun.
 3. Keeper açık olsun (arayüzde anahtar varsa "On").
 4. Defter seyrekse "Open 6 positions at once" düğmesine birkaç kez bas; mark çizgisinin soluna yakın
    (−1% ile −5% arası) yeşil çubuklar olduğundan emin ol. Yoksa tasfiye sahnesi boş geçer.
@@ -114,7 +114,7 @@ imleçle göster.
 8. Devnet yavaşsa bir işlem birkaç saniye sürebilir; düğmeye bir kez bas ve bekle, üst üste
    basma. Fiyat ve "Open 6 positions" düğmelerinde birkaç saniyelik bekleme süresi var; tek
    basış fiyatı en fazla %5 oynatır ve fiyat $45.37 ile $75.61 arasında kalır.
-9. Kayıt bitince fiyatı tekrar "Reset to $60.49" ile geri al.
+9. Kayıt bitince fiyatı tekrar "Reset to $60.49 and refill" ile geri al (tasfiye edilen snapshot pozisyonları geri açılır; iki Reset arasında en az 1 dakika bırak).
 
 ## Sürelere sığmazsa
 

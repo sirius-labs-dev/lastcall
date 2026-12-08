@@ -5,7 +5,7 @@ their liquidation price, so when the price moves, the positions that crossed are
 first entries of the tree. A keeper reads them straight from the accounts, with no indexer, and
 the program re-checks the price before it removes anything or pays anyone.
 
-- Live demo: https://lastcall-three.vercel.app
+- Live demo: https://lastcall-perps.vercel.app
 - Program (devnet): [`4UVaDBJ6JdcTmCA1dfYeCSu6JU4ymxaCZLqrhF6c2Btu`](https://explorer.solana.com/address/4UVaDBJ6JdcTmCA1dfYeCSu6JU4ymxaCZLqrhF6c2Btu?cluster=devnet)
 - Built for the Solana "Perps and Prediction Markets" hackathon (topic: liquidations and keepers)
 - Built on [Torna](https://github.com/nzengi/torna), an open-source on-chain B+ tree index, used here as a dependency
@@ -287,7 +287,7 @@ Program:
 - First deploy: [`3PBcTaxW…`](https://explorer.solana.com/tx/3PBcTaxWB6JUcUhiXoFvYggnh2hPb4V7ZBnRQeFPFdG5seTq7WvbU2ZyuyKLt1NYfYinJqdqBxwHxGobshaPVtLu?cluster=devnet)
 - Upgrade (split path for `UpdatePosition`): [`3RXiX2sv…`](https://explorer.solana.com/tx/3RXiX2svyw4YLfaGgpv7MrGxuwBvA1bBWFFQhUEWV3SzxcKTbdt3RBkSSZFxcVsbn4e1GCZUeRd5KmQ3DY5BB7HR?cluster=devnet)
 
-A liquidation run on the current market (`7103`) from the web page. The −5% button moved the
+A liquidation run on the current market (`7103`) from the web page. The −5% button (now "Crash SOL −5%") moved the
 mark from $60.49 to $57.47, and the demo keeper liquidated the 10 longs it crossed in 3
 transactions:
 
