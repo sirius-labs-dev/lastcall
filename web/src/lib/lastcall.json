@@ -1,0 +1,30 @@
+{
+  "cluster": "devnet",
+  "rpcUrl": "https://api.devnet.solana.com",
+  "symbol": "SOL-PERP",
+  "programId": "4UVaDBJ6JdcTmCA1dfYeCSu6JU4ymxaCZLqrhF6c2Btu",
+  "tornaProgramId": "C2vPNBochYrcF4yCHDrtn9SPXUobsjrfPnZ2RPHUcAN5",
+  "marketId": "7103",
+  "creator": "9XvGmv2HCcr9BDVEwnj2oN9ZMrgEDATJDKk943tMUnxq",
+  "longTreeId": 7103,
+  "shortTreeId": 7104,
+  "mmrBps": 250,
+  "rewardBps": 500,
+  "oracle": "H8MoTyWbtdYMjJmtx51nvWTUqcTFyj6SC5FUNRUZczjq",
+  "keeper": "EELWac94mxx5ksknp9QdD2XeuoUr7b6z8JDPFTmbzrkk",
+  "traders": [
+    "CQDjdRP1xN4kRfshyzVJ8BHe7x5gqeNMrtcznAaAuaQu",
+    "FvzcFirHLLHjAzHNZKDtfyTXa8kJuoNufRRWm9eazZby",
+    "8QwbNQx3BWM3kjNv2wUgjGvDscgj6jP6mHcBU8VrtJxe",
+    "2Ague7fGupSAJQzwWSn1CueagRi4ghiWeirjGpJQXcHX",
+    "EJznsqzANWrTk82sjGPyRGyGdteGhs6aF1AeoW9BY9N",
+    "DFkx2e9vURhvuC3NLyMv5mUW5KboP2rqYyy9rzKmpoxW"
+  ],
+  "anchor": "60490",
+  "replay": {
+    "source": "Jupiter Perps (mainnet-beta)",
+    "slot": 479104340,
+    "fetchedAt": "2026-12-08T19:09:25.292Z",
+    "count": 36
+  }
+}

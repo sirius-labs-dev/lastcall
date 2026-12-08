@@ -1,0 +1,18 @@
+[package]
+name = "lastcall"
+version = "0.1.0"
+edition = "2021"
+description = "Lastcall: an on-chain, price-ordered liquidation book for perps, built on the Torna B+ tree index."
+license = "MIT"
+
+# One market = two Torna trees (longs, shorts) keyed by LIQUIDATION PRICE, whose authority is a
+# market PDA. The positions a price move puts under water are therefore adjacent at one end of
+# the tree: a keeper reads that end straight from the accounts (no indexer), and this program
+# re-checks the threshold on-chain before it removes anything and pays the keeper.
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+solana-program = "3.0"
+torna-cpi = "0.1"

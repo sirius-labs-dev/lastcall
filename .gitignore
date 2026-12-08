@@ -1,0 +1,10 @@
+target/
+node_modules/
+.next/
+.vercel/
+.env*.local
+*-keypair.json
+.DS_Store
+*.tsbuildinfo
+.claude/
+CLAUDE.md
